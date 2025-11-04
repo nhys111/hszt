@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>国学经典 - 中国传统文化</title>
+    <script src="../images.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/guoxue.css">
+    <link rel="stylesheet" href="css/carousel.css">
+</head> 
+<body>
+    <!-- 头部区域 -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>中国传统文化</h1>
+            </div>
+            <div class="search-box">
+                <input type="text" placeholder="搜索...">
+                <button type="button">搜索</button>
+            </div>
+            <div class="user-actions">
+                <a href="#" class="login">登录</a>
+                <a href="#" class="register">注册</a>
+            </div>
+        </div> 
+    </header>
+
+    <!-- 导航栏 -->
+    <nav>
+        <div class="nav-container">
+            <ul class="nav-links">
+                  <li><a href="index.html">文学经典</a></li>
+                <li><a href="garden.html">园林建筑</a></li>
+                <li><a href="drama.html">戏曲艺术</a></li>
+                <li><a href="medicine.html">中医保健</a></li>
+                <li><a href="discovery.html" class="active">探索发现</a></li>
+                <li><a href="login.html">登录</a></li>
+                <li><a href="register.html">注册</a></li>
+            </ul>
+        </div>
+    </nav> 
+ 
+    <!-- 主要内容区域 -->
+    <main>
+
+        
+        <!-- 轮播图部分 -->
+        <div class="carousel">
+            <img src="images/zhouyi.jpg" alt="周易" class="carousel-image">
+            <img src="images/shijing.jpg" alt="诗经" class="carousel-image">
+            <img src="images/mengzi.jpg" alt="孟子" class="carousel-image">
+            <img src="images/shangshu.jpg" alt="尚书" class="carousel-image">
+            <img src="images/daxue.jpg" alt="大学" class="carousel-image">
+            <img src="images/shiji.jpg" alt="史记" class="carousel-image">
+        </div>
+
+        <div class="main-container">
+          <audio src="./music/1.mp3" controls autoplay loop></audio>
+            <section class="classics-grid">
+                <article class="classic-item">
+                    <div class="classic-image">
+                        <img src="images/zhouyi.jpg" alt="周易">
+                    </div>
+                    <div class="classic-content">
+                        <h2>周易</h2>
+                        <p>《周易》是中国古代最重要的典籍之一，被誉为"群经之首"。它通过八卦和六十四卦的符号系统，阐述了宇宙万物的变化规律。</p>
+                    </div>
+                </article>
+
+                <article class="classic-item">
+                    <div class="classic-image">
+                        <img src="images/shijing.jpg" alt="诗经">
+                    </div>
+                    <div class="classic-content">
+                        <h2>诗经</h2>
+                        <p>《诗经》是中国最早的诗歌总集，收录了从西周初年到春秋中叶的诗歌305篇，分为风、雅、颂三部分。</p>
+                    </div>
+                </article>
+
+                <article class="classic-item">
+                    <div class="classic-image">
+                        <img src="images/mengzi.jpg" alt="孟子">
+                    </div>
+                    <div class="classic-content">
+                        <h2>孟子</h2>
+                        <p>《孟子》是儒家经典著作，记录了孟子的言行和思想，阐述了"性善论"和"仁政"等重要思想。</p>
+                    </div>
+                </article>
+
+                <article class="classic-item">
+                    <div class="classic-image">
+                        <img src="images/shangshu.jpg" alt="尚书">
+                    </div>
+                    <div class="classic-content">
+                        <h2>尚书</h2>
+                        <p>《尚书》是中国最早的史书，记载了上古时期的重要历史事件和政治制度，是研究中国古代历史的重要资料。</p>
+                    </div>
+                </article>
+
+                <article class="classic-item">
+                    <div class="classic-image">
+                        <img src="images/daxue.jpg" alt="大学">
+                    </div>
+                    <div class="classic-content">
+                        <h2>大学</h2>
+                        <p>《大学》是儒家经典之一，阐述了修身、齐家、治国、平天下的重要思想，是古代士人必读的经典著作。</p>
+                    </div>
+                </article>
+
+                <article class="classic-item">
+                    <div class="classic-image">
+                        <img src="images/shiji.jpg" alt="史记">
+                    </div>
+                    <div class="classic-content">
+                        <h2>史记</h2>
+                        <p>《史记》是中国第一部纪传体通史，记载了从黄帝到汉武帝时期的历史，被誉为"史家之绝唱，无韵之离骚"。</p>
+                    </div>
+                </article>
+            </section>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2025 中国传统文化网站 版权所有</p>
+        </div>
+    </footer>
+
+    <!-- 引入轮播图JavaScript -->
+    <script src="js/carousel.js"></script>
+</body>
+</html> 

@@ -1,0 +1,105 @@
+/* 园林建筑页面特定样式 */
+.garden-showcase {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px 0;
+}  
+
+.garden-item { 
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.garden-item.large {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.garden-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.garden-image {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.garden-item.large .garden-image {
+    height: 300px;
+}
+
+.garden-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.garden-item:hover .garden-image img {
+    transform: scale(1.05);
+}
+
+.garden-content {
+    padding: 20px;
+}
+
+.garden-content h2 {
+    color: #c41e3a;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.garden-item.large .garden-content h2 {
+    font-size: 24px;
+}
+
+.garden-content p {
+    color: #666;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.garden-item.large .garden-content p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* 响应式设计 */
+@media (max-width: 1200px) {
+    .garden-showcase {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .garden-item.large {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+    
+    .garden-item.large .garden-image {
+        height: 250px;
+    }
+}
+
+@media (max-width: 768px) {
+    .garden-showcase {
+        grid-template-columns: 1fr;
+    }
+    
+    .garden-item.large {
+        grid-column: span 1;
+    }
+    
+    .garden-image {
+        height: 180px;
+    }
+    
+    .garden-item.large .garden-image {
+        height: 200px;
+    }
+} 

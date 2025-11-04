@@ -1,0 +1,138 @@
+/* 全局样式重置 */
+* {
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+}
+ 
+body {
+    font-family: "Microsoft YaHei", sans-serif;
+    line-height: 1.6;
+    color: #333;
+} 
+
+/* 通用容器样式 */
+.header-container,
+.nav-container,
+.main-container,
+.footer-container {
+    width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* 头部样式 */
+header {
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 20px 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 24px;
+    color: #c41e3a;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    width: 300px;
+}
+
+.search-box button {
+    padding: 8px 20px;
+    background-color: #c41e3a;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.user-actions {
+    display: flex;
+    gap: 20px;
+}
+
+.user-actions a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.user-actions a:hover {
+    color: #c41e3a;
+}
+
+/* 导航栏样式 */
+nav {
+    background-color: #c41e3a;
+    padding: 15px 0;
+}
+
+.nav-container ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+}
+
+.nav-container a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+.nav-container a:hover {
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 4px;
+}
+
+/* 主要内容区域样式 */
+main {
+    padding: 40px 0;
+    min-height: calc(100vh - 300px);
+}
+
+/* 页脚样式 */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+/* 响应式设计 */
+@media (max-width: 1200px) {
+    .header-container,
+    .nav-container,
+    .main-container,
+    .footer-container {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .nav-container ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+} 
